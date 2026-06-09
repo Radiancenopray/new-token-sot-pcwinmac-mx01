@@ -1,4 +1,4 @@
-# 
+# Atualizado new token sniper bot predefinições para Mac OS | Automático new token sniper bot predefinições para PC Windows. Com feeds em tempo real e varredura de pools de liquidez — otimizado para máximo desempeño en cada plataforma.
 
 
 
